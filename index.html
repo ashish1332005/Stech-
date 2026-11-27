@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
 </head>
-<body class="sober-editorial">
+<body class="visual-balanced">
 
   <!-- ========================================================================
        CLEAN SINGLE-TIER INSTITUTIONAL HEADER
@@ -147,273 +147,303 @@
   </header>
 
   <!-- ========================================================================
-       1. SOBER EDITORIAL HERO (FLAT INSTITUTIONAL NAVY, ZERO GRADIENTS/GLOWS)
+       1. VISUAL-FIRST HERO (WARM ROYAL NAVY + GOLD ACCENT + FULL VIDEO STAGE)
        ======================================================================== -->
-  <section class="sober-hero">
-    <div class="container sober-hero-grid">
-      <div class="sober-hero-copy">
-        <p class="sober-kicker">Bhilwara, Rajasthan &middot; Est. 1998</p>
-        <h1 class="sober-h1">Practical Education for School, Healthcare &amp; Teaching Careers</h1>
-        <p class="sober-lead">
-          Six recognized institutions on a 25-bigha campus in Pansal, Bhilwara — offering CBSE schooling from Nursery to Class XII alongside Nursing, Pharmacy, Paramedical, Ayurveda, and Women’s Higher Education.
+  <section class="vb-hero">
+    <div class="container vb-hero-grid">
+      <div class="vb-hero-copy" data-reveal="up">
+        <span class="vb-kicker">Bhilwara &middot; Estd. 1998 &middot; Admissions 2026–27</span>
+        <h1 class="vb-h1">Build Your Future at <span>S.Tech Group</span></h1>
+        <p class="vb-lead">
+          CBSE School (Nursery–XII), Nursing, Pharmacy, Paramedical, Ayurveda &amp; Girls’ College on one 25-bigha campus.
         </p>
-        <div class="sober-hero-actions">
-          <a href="admission-enquiry.html" class="sober-btn-primary">Admissions 2026–27</a>
-          <button type="button" class="sober-btn-link" data-open-video="assets/images/campus-tour.mp4">
-            Watch Campus Film &rarr;
+        <div class="vb-hero-actions">
+          <a href="admission-enquiry.html" class="vb-btn-accent">
+            Apply Now
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <button type="button" class="vb-btn-outline" data-open-video="assets/images/campus-tour.mp4">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Watch Campus Film
           </button>
         </div>
       </div>
 
-      <div class="sober-hero-media">
+      <div class="vb-hero-visual" data-reveal="left" data-delay="100">
         <video src="assets/images/campus-life-reel.mp4" poster="assets/images/isb-senior-stem.jpg" autoplay muted loop playsinline></video>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       2. CLEAN HAIRLINE STATS STRIP
+       2. CLEAN 4-NUMBER STATS BAR (NO CLUTTER)
        ======================================================================== -->
-  <section class="sober-stats-band">
-    <div class="container sober-stats-grid">
-      <div class="sober-stat-cell">
-        <span class="sober-stat-val">1998</span>
-        <span class="sober-stat-desc">Serving students in Bhilwara for over 25 years</span>
+  <section class="vb-stats-strip">
+    <div class="container vb-stats-grid">
+      <div class="vb-stat">
+        <strong>1998</strong>
+        <span>Years of Trust in Bhilwara</span>
       </div>
-      <div class="sober-stat-cell">
-        <span class="sober-stat-val">6</span>
-        <span class="sober-stat-desc">Institutes approved by CBSE, RUHS, INC, PCI &amp; NCTE</span>
+      <div class="vb-stat">
+        <strong>6</strong>
+        <span>Approved Institutes</span>
       </div>
-      <div class="sober-stat-cell">
-        <span class="sober-stat-val">25 Bigha</span>
-        <span class="sober-stat-desc">Campus with labs, sports grounds &amp; separate hostels</span>
+      <div class="vb-stat">
+        <strong>25 Bigha</strong>
+        <span>Green Campus &amp; Hostels</span>
       </div>
-      <div class="sober-stat-cell">
-        <span class="sober-stat-val">4.5 / 5</span>
-        <span class="sober-stat-desc">Average parent &amp; student rating across 279+ reviews</span>
+      <div class="vb-stat">
+        <strong>4.5 / 5</strong>
+        <span>279+ Parent &amp; Student Reviews</span>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       3. OUR INSTITUTIONS & PROGRAMS (CLEAN EDITORIAL GRID, ZERO EMOJI CLUTTER)
+       3. VISUAL-FIRST 6 INSTITUTIONS SHOWCASE (PHOTO CARDS + ARROW ICONS → + SMOOTH HOVER)
        ======================================================================== -->
-  <section class="sober-section" id="academics">
+  <section class="vb-section" id="academics">
     <div class="container">
-      <div class="sober-section-head">
+      <div class="vb-section-head">
         <div>
-          <p class="sober-eyebrow">Academic Directory</p>
-          <h2 class="sober-h2">Six Institutions Under One Campus</h2>
+          <span class="vb-eyebrow">Academic Pathways</span>
+          <h2 class="vb-h2">Explore Our 6 Institutes</h2>
         </div>
         <div class="filter-tabs">
           <button class="filter-tab active" data-filter="all">All (6)</button>
-          <button class="filter-tab" data-filter="healthcare">Healthcare (4)</button>
-          <button class="filter-tab" data-filter="school">School (1)</button>
-          <button class="filter-tab" data-filter="higher-ed">Girls’ College (1)</button>
+          <button class="filter-tab" data-filter="healthcare">Healthcare</button>
+          <button class="filter-tab" data-filter="school">School</button>
+          <button class="filter-tab" data-filter="higher-ed">Girls’ College</button>
         </div>
       </div>
 
-      <div class="programs-grid sober-cards-grid">
-        <article class="program-card sober-card" data-category="school">
-          <div class="program-card-media">
-            <img src="assets/images/isb-early-years.jpg" alt="S.Tech CBSE School Students" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">CBSE Aff. No. 1730770 &middot; Nursery to XII</span>
-            <h3>S.Tech International School</h3>
-            <p>Science (PCM/PCB), Commerce, and Humanities with 60 seats per stream, NDA foundation, and residential hostels.</p>
-            <div class="program-card-footer">
-              <a href="school.html" class="sober-card-link">View School Details &rarr;</a>
-              <a href="school-fee.html" class="sober-card-sub">Fee 2026–27</a>
+      <div class="programs-grid vb-photo-grid">
+        <!-- 1. School -->
+        <a href="school.html" class="program-card vb-photo-card" data-category="school" data-reveal="up" data-delay="50">
+          <img src="assets/images/isb-early-years.jpg" alt="S.Tech CBSE International School" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>CBSE 1730770 &middot; Nursery – XII</span>
+              <h3>S.Tech CBSE School</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
 
-        <article class="program-card sober-card" data-category="healthcare">
-          <div class="program-card-media">
-            <img src="assets/images/bdcs-nursing-ward.jpg" alt="S.Tech College of Nursing" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">RUHS &middot; INC &middot; RNC &middot; 160 Total Seats</span>
-            <h3>College of Nursing</h3>
-            <p>B.Sc. Nursing (50), GNM (50), Post Basic B.Sc. (30), and M.Sc. Nursing (30) with hospital clinical postings.</p>
-            <div class="program-card-footer">
-              <a href="nursing.html" class="sober-card-link">View Nursing Courses &rarr;</a>
-              <a href="fee-structure.html" class="sober-card-sub">Fee Structure</a>
+        <!-- 2. Nursing -->
+        <a href="nursing.html" class="program-card vb-photo-card" data-category="healthcare" data-reveal="up" data-delay="100">
+          <img src="assets/images/bdcs-nursing-ward.jpg" alt="S.Tech College of Nursing" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>RUHS &middot; INC &middot; RNC &middot; 160 Seats</span>
+              <h3>College of Nursing</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
 
-        <article class="program-card sober-card" data-category="healthcare">
-          <div class="program-card-media">
-            <img src="assets/images/pharmacy-lab.png" alt="S.Tech College of Pharmacy" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">PCI &amp; RUHS Approved &middot; 60 Seats</span>
-            <h3>College of Pharmacy (D.Pharm)</h3>
-            <p>Two-year full-time Diploma in Pharmacy covering pharmaceutics, pharmacology, and clinical compounding.</p>
-            <div class="program-card-footer">
-              <a href="pharmacy.html" class="sober-card-link">View D.Pharm Program &rarr;</a>
-              <span class="sober-card-sub">2 Years</span>
+        <!-- 3. Pharmacy -->
+        <a href="pharmacy.html" class="program-card vb-photo-card" data-category="healthcare" data-reveal="up" data-delay="150">
+          <img src="assets/images/pharmacy-lab.png" alt="S.Tech College of Pharmacy D.Pharm" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>PCI &amp; RUHS &middot; 60 Seats</span>
+              <h3>Pharmacy (D.Pharm)</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
 
-        <article class="program-card sober-card" data-category="healthcare">
-          <div class="program-card-media">
-            <img src="assets/images/bdcs-pharmacy-research.jpg" alt="S.Tech Paramedical Institute" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">RSAHC Code 1233 &middot; 50 Seats / Course</span>
-            <h3>Paramedical Sciences</h3>
-            <p>Two-year diplomas in DMLT, DRT, DOTT, DCLT, and DECTT with pathology and imaging laboratory training.</p>
-            <div class="program-card-footer">
-              <a href="paramedical.html" class="sober-card-link">View 5 Diplomas &rarr;</a>
-              <span class="sober-card-sub">RSAHC Affiliated</span>
+        <!-- 4. Paramedical -->
+        <a href="paramedical.html" class="program-card vb-photo-card" data-category="healthcare" data-reveal="up" data-delay="50">
+          <img src="assets/images/bdcs-pharmacy-research.jpg" alt="S.Tech Paramedical Institute" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>RSAHC 1233 &middot; 5 Diplomas</span>
+              <h3>Paramedical Sciences</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
 
-        <article class="program-card sober-card" data-category="healthcare">
-          <div class="program-card-media">
-            <img src="assets/images/ayurveda-herbal.png" alt="S.Tech College of Ayurveda" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">DSRRAU Jodhpur &amp; RANC Approved</span>
-            <h3>College of Ayurveda</h3>
-            <p>DAN&amp;P and B.Sc. Ayurveda Nursing &amp; Pharmacy combining classical Samhitas with teaching hospital practice.</p>
-            <div class="program-card-footer">
-              <a href="ayurveda.html" class="sober-card-link">View Ayurveda &rarr;</a>
-              <span class="sober-card-sub">Teaching Hospital</span>
+        <!-- 5. Ayurveda -->
+        <a href="ayurveda.html" class="program-card vb-photo-card" data-category="healthcare" data-reveal="up" data-delay="100">
+          <img src="assets/images/ayurveda-herbal.png" alt="S.Tech College of Ayurveda" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>DSRRAU &middot; RANC Approved</span>
+              <h3>College of Ayurveda</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
 
-        <article class="program-card sober-card" data-category="higher-ed">
-          <div class="program-card-media">
-            <img src="assets/images/girls-college.png" alt="S.Tech Girls College Pansal" loading="lazy" />
-          </div>
-          <div class="program-card-body">
-            <span class="sober-meta">MDSU &middot; SCERT &middot; NCTE (Bikaner)</span>
-            <h3>Girls’ College, Pansal</h3>
-            <p>Dedicated girls-only campus offering B.Sc., 2-Year D.El.Ed. teacher training (REET/CTET), and D.Pharm.</p>
-            <div class="program-card-footer">
-              <a href="girls-college.html" class="sober-card-link">View Girls’ College &rarr;</a>
-              <span class="sober-card-sub">Girls Hostel</span>
+        <!-- 6. Girls College -->
+        <a href="girls-college.html" class="program-card vb-photo-card" data-category="higher-ed" data-reveal="up" data-delay="150">
+          <img src="assets/images/girls-college.png" alt="S.Tech Girls College Pansal" loading="lazy" />
+          <div class="vb-card-scrim">
+            <div class="vb-card-text">
+              <span>MDSU &middot; SCERT &middot; NCTE</span>
+              <h3>Girls’ College, Pansal</h3>
             </div>
+            <span class="vb-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </div>
-        </article>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       4. CAMPUS LIFE & TRAINING (2-COLUMN EDITORIAL FEATURE ON WARM OFF-WHITE)
+       4. INTERACTIVE CAMPUS GALLERY SLIDER WITH CIRCULAR ← / → ARROW BUTTONS
        ======================================================================== -->
-  <section class="sober-section sober-bg-warm">
-    <div class="container sober-editorial-grid">
-      <div>
-        <p class="sober-eyebrow">Campus &amp; Practical Training</p>
-        <h2 class="sober-h2">Built Around Labs, Clinical Postings &amp; Discipline</h2>
-        <p class="sober-body">
-          Classroom theory is only half of the degree. Students at S.Tech spend regular hours inside diagnostic pathology labs, nursing simulation wards, robotics workshops, and multi-specialty partner hospitals across Bhilwara.
-        </p>
-        <ul class="sober-check-list">
-          <li><strong>Separate Residential Hostels:</strong> AC and Non-AC rooms for boys and girls with vegetarian mess, evening revision hours, and 24/7 supervision.</li>
-          <li><strong>Sports, NCC &amp; NDA Ground:</strong> Cricket, football, athletics track, Scout camp, and dedicated physical training for defence aspirants.</li>
-          <li><strong>Direct Counseling &amp; Placement:</strong> Guidance for RUHS counseling, government nursing/lab exams, and hospital placements.</li>
-        </ul>
-        <div style="display:flex; gap:1.25rem; flex-wrap:wrap; margin-top:1.25rem;">
-          <a href="about-us.html" class="sober-card-link">About S.Tech &amp; Leadership &rarr;</a>
-          <a href="services.html" class="sober-card-link">Sports, Events &amp; NCC &rarr;</a>
+  <section class="vb-section vb-bg-ivory">
+    <div class="container">
+      <div class="vb-section-head" style="margin-bottom:1.5rem;">
+        <div>
+          <span class="vb-eyebrow">Life on Campus</span>
+          <h2 class="vb-h2">Labs, Sports &amp; Hostels</h2>
+        </div>
+        <div class="vb-slider-arrows">
+          <button type="button" class="vb-circle-arrow" id="dallasExplorePrev" aria-label="Previous Highlight">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <button type="button" class="vb-circle-arrow next" id="dallasExploreNext" aria-label="Next Highlight">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
         </div>
       </div>
 
-      <div class="sober-photo-pair">
-        <img src="assets/images/isb-senior-stem.jpg" alt="S.Tech Students in Robotics and Science Lab" loading="lazy" />
-        <img src="assets/images/dallas-hostel-life.jpg" alt="S.Tech Residential Hostel Study Lounge" loading="lazy" />
+      <div class="vb-showcase-slider">
+        <div class="dallas-explore-center-card vb-slider-stage">
+          <div class="dallas-explore-slide active">
+            <img src="assets/images/isb-senior-stem.jpg" alt="AI and Robotics Lab" />
+            <div class="vb-slide-caption">
+              <div>
+                <span>STEM &amp; Innovation</span>
+                <h3>AI, Robotics &amp; Science Laboratories</h3>
+              </div>
+              <a href="school.html" class="vb-arrow-pill">Explore &rarr;</a>
+            </div>
+          </div>
+
+          <div class="dallas-explore-slide">
+            <img src="assets/images/bdcs-nursing-ward.jpg" alt="Nursing Clinical Wards" />
+            <div class="vb-slide-caption">
+              <div>
+                <span>Hospital Training</span>
+                <h3>Clinical Simulation &amp; Multi-Specialty Postings</h3>
+              </div>
+              <a href="nursing.html" class="vb-arrow-pill">Explore &rarr;</a>
+            </div>
+          </div>
+
+          <div class="dallas-explore-slide">
+            <img src="assets/images/dallas-sports-nda.jpg" alt="Sports Ground and NDA Obstacle Track" />
+            <div class="vb-slide-caption">
+              <div>
+                <span>Athletics &amp; NCC</span>
+                <h3>25-Bigha Sports Ground &amp; NDA Training Track</h3>
+              </div>
+              <button type="button" class="vb-arrow-pill" data-open-video="assets/images/campus-activities.mp4">Watch Video &rarr;</button>
+            </div>
+          </div>
+
+          <div class="dallas-explore-slide">
+            <img src="assets/images/dallas-hostel-life.jpg" alt="Separate Boys and Girls Hostels" />
+            <div class="vb-slide-caption">
+              <div>
+                <span>Residential Life</span>
+                <h3>Separate AC &amp; Non-AC Boys &amp; Girls Hostels</h3>
+              </div>
+              <a href="about-us.html" class="vb-arrow-pill">Explore &rarr;</a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       5. NEWSROOM & UPCOMING ADMISSION DATES (CLEAN EDITORIAL LIST)
+       5. COMPACT NEWS & ADMISSION QUICK LINKS
        ======================================================================== -->
-  <section class="sober-section">
-    <div class="container sober-news-grid">
+  <section class="vb-section">
+    <div class="container vb-news-layout">
       <div>
-        <div class="sober-section-head" style="margin-bottom:1.25rem;">
+        <div class="vb-section-head" style="margin-bottom:1.25rem;">
           <div>
-            <p class="sober-eyebrow">Campus Updates</p>
-            <h2 class="sober-h2">Recent News &amp; Student Honors</h2>
+            <span class="vb-eyebrow">Highlights</span>
+            <h2 class="vb-h2">Campus News &amp; Honors</h2>
           </div>
-          <a href="blog.html" class="sober-card-link">All Articles &rarr;</a>
+          <a href="blog.html" class="vb-text-arrow">All News &rarr;</a>
         </div>
 
-        <div class="sober-news-list">
-          <a href="achievements.html" class="sober-news-row">
-            <img src="assets/images/girls-college.png" alt="Dr. Stukriti Honored by President of India" loading="lazy" />
-            <div>
-              <span class="sober-meta">Honors</span>
-              <h4>Pharmacy Student Dr. Stukriti Honored by the President of India</h4>
-              <p>National recognition for academic excellence in pharmaceutical sciences.</p>
+        <div class="vb-news-cards">
+          <a href="achievements.html" class="vb-news-card">
+            <img src="assets/images/girls-college.png" alt="Dr. Stukriti Presidential Honor" loading="lazy" />
+            <div class="vb-news-body">
+              <span>Moments of Pride</span>
+              <h4>Pharmacy Student Dr. Stukriti Honored by President of India</h4>
             </div>
+            <span class="vb-mini-arrow">&rarr;</span>
           </a>
 
-          <a href="services.html#ncc-case-study" class="sober-news-row">
-            <img src="assets/images/dallas-sports-nda.jpg" alt="NCC Camp and Athletics" loading="lazy" />
-            <div>
-              <span class="sober-meta">NCC &amp; Sports</span>
-              <h4>Annual NCC Camp &amp; Inter-House Athletics on Our 25-Bigha Campus</h4>
-              <p>Cadets complete obstacle drills, parade training, and community service camps.</p>
+          <a href="services.html#ncc-case-study" class="vb-news-card">
+            <img src="assets/images/ncc-camp.webp" alt="NCC Camp at S.Tech" loading="lazy" />
+            <div class="vb-news-body">
+              <span>Leadership</span>
+              <h4>Annual NCC &amp; Scout Camp on 25-Bigha Campus</h4>
             </div>
+            <span class="vb-mini-arrow">&rarr;</span>
           </a>
 
-          <a href="blog.html" class="sober-news-row">
-            <img src="assets/images/campus-aerial.jpg" alt="S.Tech 100% CBSE Board Results" loading="lazy" />
-            <div>
-              <span class="sober-meta">Academics</span>
-              <h4>100% CBSE Board Results with 90%+ Toppers &amp; AI/Robotics Exhibits</h4>
-              <p>Class X and XII cohorts achieve full pass results alongside science showcases.</p>
+          <a href="blog.html" class="vb-news-card">
+            <img src="assets/images/campus-aerial.jpg" alt="100% CBSE Board Results" loading="lazy" />
+            <div class="vb-news-body">
+              <span>Board Results</span>
+              <h4>100% CBSE Result with 90%+ Toppers &amp; Robotics Projects</h4>
             </div>
+            <span class="vb-mini-arrow">&rarr;</span>
           </a>
         </div>
       </div>
 
-      <aside class="sober-dates-box">
-        <p class="sober-eyebrow">2026–27 Session</p>
-        <h3>Key Dates &amp; Quick Links</h3>
-        <div class="sober-dates-list">
-          <a href="admission-enquiry.html" class="sober-date-item">
-            <span class="sober-date-tag">OPEN</span>
-            <div>
-              <strong>Admissions Open 2026–27</strong>
-              <span>All 6 Wings &middot; Pansal Campus &amp; Patel Nagar Office</span>
-            </div>
+      <aside class="vb-quick-box">
+        <span class="vb-eyebrow">Admissions 2026–27</span>
+        <h3>Important Resources</h3>
+        <div class="vb-quick-links">
+          <a href="admission-enquiry.html" class="vb-quick-row">
+            <span>Online Admission Enquiry</span>
+            <span>&rarr;</span>
           </a>
-          <a href="school-fee.html" class="sober-date-item">
-            <span class="sober-date-tag">APR 01</span>
-            <div>
-              <strong>CBSE School New Session</strong>
-              <span>Nursery to Class XII &middot; View 2026–27 Fee Structure</span>
-            </div>
+          <a href="fee-structure.html" class="vb-quick-row">
+            <span>College Fee Structure</span>
+            <span>&rarr;</span>
           </a>
-          <a href="fee-structure.html" class="sober-date-item">
-            <span class="sober-date-tag">FEES</span>
-            <div>
-              <strong>College Fee Structure</strong>
-              <span>Nursing, D.Pharm, Paramedical &amp; Girls’ College</span>
-            </div>
+          <a href="school-fee.html" class="vb-quick-row">
+            <span>CBSE School Fee 2026–27</span>
+            <span>&rarr;</span>
           </a>
-          <a href="documents.html" class="sober-date-item">
-            <span class="sober-date-tag">DOCS</span>
-            <div>
-              <strong>Mandatory Public Disclosures</strong>
-              <span>Affiliation Letters, NOCs &amp; Prospectus PDF</span>
-            </div>
+          <a href="documents.html" class="vb-quick-row">
+            <span>Mandatory Disclosures &amp; NOC</span>
+            <span>&rarr;</span>
+          </a>
+          <a href="https://stechbhl.in/wp-content/uploads/2025/01/STECH-GROUP_-Prospectus.pdf" target="_blank" rel="noopener" class="vb-quick-row">
+            <span>Download E-Prospectus (PDF)</span>
+            <span>&rarr;</span>
           </a>
         </div>
-        <a href="admission-enquiry.html" class="sober-btn-dark" style="width:100%; margin-top:1.25rem;">Submit Admission Enquiry</a>
       </aside>
     </div>
   </section>
@@ -424,7 +454,7 @@
   <section class="campus-map-section" id="campus-location">
     <div class="container campus-map-grid">
       <div class="campus-map-info">
-        <p class="sober-eyebrow" style="margin-bottom:0;">Location &amp; Contact</p>
+        <span class="vb-eyebrow" style="margin-bottom:0;">Campus Location</span>
         <h2>Visit Our 25-Bigha Campus</h2>
         <div class="campus-map-row">
           <div><strong>Main Campus</strong>NH Service Road, Suras Chauraha (Pansal), Bhilwara, Rajasthan – 311802</div>
@@ -439,7 +469,7 @@
           <div><strong>Email</strong><a href="mailto:info@stechbhl.in">info@stechbhl.in</a></div>
         </div>
         <div class="campus-map-actions">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=S.Tech+Group+of+Education+Suras+Chauraha+Pansal+Bhilwara+Rajasthan" target="_blank" rel="noopener" class="sober-btn-dark">Get Directions &rarr;</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=S.Tech+Group+of+Education+Suras+Chauraha+Pansal+Bhilwara+Rajasthan" target="_blank" rel="noopener" class="vb-btn-accent" style="padding:0.65rem 1.2rem; font-size:0.84rem;">Get Directions &rarr;</a>
           <a href="admission-enquiry.html" class="btn btn-outline">Book a Visit</a>
         </div>
       </div>
@@ -450,10 +480,10 @@
   </section>
 
   <!-- ========================================================================
-       SOBER INSTITUTIONAL FOOTER
+       INSTITUTIONAL FOOTER
        ======================================================================== -->
   <footer class="site-footer">
-    <div class="footer-main" style="padding: 3.25rem 0 2.25rem;">
+    <div class="footer-main" style="padding: 3rem 0 2rem;">
       <div class="container footer-grid">
         <div class="footer-brand">
           <a href="index.html" style="display:inline-block; background:#FFFFFF; padding:0.45rem 0.75rem; border-radius:6px;">
