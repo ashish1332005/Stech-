@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 84" fill="none">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D56330"/>
+      <stop offset="100%" stop-color="#B04316"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem Shield -->
+  <g transform="translate(4, 6)">
+    <path d="M36 2L68 14V38C68 56.5 54.4 72.8 36 78C17.6 72.8 4 56.5 4 38V14L36 2Z" fill="url(#brandGrad)" stroke="#0F172A" stroke-width="2.5"/>
+    <path d="M36 9L61 18.5V38C61 52.8 50.3 66 36 70.5C21.7 66 11 52.8 11 38V18.5L36 9Z" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+    <!-- Open Book & Rising Sun / Torch inside Crest -->
+    <circle cx="36" cy="27" r="7" fill="url(#goldGrad)"/>
+    <path d="M36 16V13M25 27H22M47 27H50M28 19L26 17M44 19L46 17" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+    <!-- S Monogram & Book Pages -->
+    <path d="M20 49C25 46 31 47 36 51C41 47 47 46 52 49V37C47 34 41 35 36 39C31 35 25 34 20 37V49Z" fill="#FFFFFF"/>
+    <path d="M20 54C25 51.5 31 52.5 36 56C41 52.5 47 51.5 52 54" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Typography -->
+  <g transform="translate(86, 14)">
+    <text x="0" y="26" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.03em" fill="#0F172A">S.TECH</text>
+    <rect x="108" y="6" width="6" height="22" rx="3" fill="#D56330"/>
+    <text x="122" y="25" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="0.12em" fill="#D56330">GROUP</text>
+    <text x="0" y="45" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.16em" fill="#334155">OF EDUCATION • BHILWARA</text>
+    <text x="0" y="60" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="9.5" font-weight="500" letter-spacing="0.06em" fill="#64748B">ESTD. 1998 • CBSE • RUHS • INC • PCI • NCTE</text>
+  </g>
+</svg>

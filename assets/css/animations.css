@@ -1,0 +1,116 @@
+/* ==========================================================================
+   MANIPAL-INSPIRED SMOOTH SCROLL, NAVBAR & FOOTER ANIMATION SYSTEM
+   ========================================================================== */
+
+/* 1. Scroll Reveal Primitives */
+[data-reveal] {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-reveal="up"] {
+  transform: translateY(34px);
+}
+
+[data-reveal="down"] {
+  transform: translateY(-28px);
+}
+
+[data-reveal="left"] {
+  transform: translateX(-34px);
+}
+
+[data-reveal="right"] {
+  transform: translateX(34px);
+}
+
+[data-reveal="scale"] {
+  transform: scale(0.94);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Stagger Delays for Grids (Navbar, Cards, Footer Columns) */
+[data-delay="100"] { transition-delay: 90ms; }
+[data-delay="200"] { transition-delay: 180ms; }
+[data-delay="300"] { transition-delay: 270ms; }
+[data-delay="400"] { transition-delay: 360ms; }
+[data-delay="500"] { transition-delay: 450ms; }
+[data-delay="600"] { transition-delay: 540ms; }
+
+/* 2. Navbar Entrance & Link Hover Micro-Animations */
+@keyframes headerSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.site-header {
+  animation: headerSlideDown 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Pulse Ring on Admissions Open Indicator */
+@keyframes pulseDot {
+  0% {
+    box-shadow: 0 0 0 0 rgba(213, 99, 48, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(213, 99, 48, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(213, 99, 48, 0);
+  }
+}
+
+.live-pulse {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #10B981;
+  animation: pulseDot 2s infinite;
+}
+
+/* 3. Button Sheen Hover Effect */
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary:hover::after {
+  left: 135%;
+}
+
+/* 4. Footer Wave & Column Stagger Reveal */
+.site-footer [data-reveal] {
+  transition-duration: 0.85s;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-slide-bg {
+    transition: none !important;
+  }
+}
