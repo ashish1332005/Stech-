@@ -4920,3 +4920,470 @@ html, body {
     height: 40px;
   }
 }
+
+/* ==========================================================================
+   19. SOBER ANTI-AI EDITORIAL THEME (FLAT COLORS, ZERO GLOW, AIRY WHITESPACE)
+   ========================================================================== */
+body.sober-editorial {
+  background: #FFFFFF;
+  color: #111827;
+}
+
+/* Flat Solid Institutional Hero — Zero Gradients, Zero Glowing Pills */
+.sober-hero {
+  background: #161942;
+  color: #FFFFFF;
+  padding: 3.5rem 0;
+  border-bottom: 3px solid #D99B16;
+}
+
+.sober-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.sober-kicker {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #E5B94B;
+  margin-bottom: 0.85rem;
+}
+
+.sober-h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.6vw, 3.05rem);
+  font-weight: 700;
+  line-height: 1.16;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.sober-lead {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #CBD5E1;
+  margin-bottom: 1.75rem;
+  max-width: 540px;
+}
+
+.sober-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.sober-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  color: #161942;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.82rem 1.65rem;
+  border-radius: 4px;
+  border: 1px solid #FFFFFF;
+}
+
+.sober-btn-primary:hover {
+  background: #E5B94B;
+  border-color: #E5B94B;
+  color: #111827;
+}
+
+.sober-btn-link {
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.sober-btn-link:hover {
+  color: #E5B94B;
+  border-bottom-color: #E5B94B;
+}
+
+.sober-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #161942;
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.78rem 1.45rem;
+  border-radius: 4px;
+  border: 1px solid #161942;
+}
+
+.sober-btn-dark:hover {
+  background: #232866;
+  color: #FFFFFF;
+}
+
+.sober-hero-media {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #0B0E26;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sober-hero-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Hairline Stats Strip */
+.sober-stats-band {
+  background: #FFFFFF;
+  border-bottom: 1px solid #E5E7EB;
+  padding: 2rem 0;
+}
+
+.sober-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.sober-stat-cell {
+  padding: 0.25rem 1.5rem;
+  border-right: 1px solid #E5E7EB;
+}
+
+.sober-stat-cell:first-child { padding-left: 0; }
+.sober-stat-cell:last-child { border-right: none; padding-right: 0; }
+
+.sober-stat-val {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #161942;
+  line-height: 1.15;
+  margin-bottom: 0.25rem;
+}
+
+.sober-stat-desc {
+  display: block;
+  font-size: 0.84rem;
+  color: #4B5563;
+  line-height: 1.45;
+}
+
+/* Sober Sections & Cards */
+.sober-section {
+  padding: 3.75rem 0;
+}
+
+.sober-bg-warm {
+  background: #F7F7F5;
+  border-top: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.sober-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.sober-eyebrow {
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #161942;
+  margin-bottom: 0.4rem;
+}
+
+.sober-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 2.7vw, 2.25rem);
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.sober-body {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #374151;
+  margin: 1rem 0 1.25rem;
+}
+
+.sober-cards-grid {
+  gap: 1.5rem;
+}
+
+.sober-card {
+  border-radius: 6px;
+  border: 1px solid #E5E7EB;
+  box-shadow: none;
+  background: #FFFFFF;
+}
+
+.sober-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(17, 24, 39, 0.12);
+  border-color: #CBD5E1;
+}
+
+.sober-card .program-card-media {
+  height: 195px;
+}
+
+.sober-meta {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6B7280;
+  margin-bottom: 0.3rem;
+}
+
+.sober-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.45rem;
+}
+
+.sober-card p {
+  font-size: 0.88rem;
+  color: #4B5563;
+  line-height: 1.55;
+}
+
+.sober-card-link {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #161942;
+}
+
+.sober-card-link:hover {
+  color: #B47B12;
+}
+
+.sober-card-sub {
+  font-size: 0.78rem;
+  color: #6B7280;
+  font-weight: 600;
+}
+
+/* 2-Column Editorial Training Feature */
+.sober-editorial-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.sober-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+.sober-check-list li {
+  padding-left: 1rem;
+  border-left: 2px solid #D99B16;
+  line-height: 1.55;
+}
+
+.sober-photo-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.sober-photo-pair img {
+  width: 100%;
+  height: 215px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 6px;
+  border: 1px solid #E5E7EB;
+}
+
+/* Newsroom & Key Dates */
+.sober-news-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.sober-news-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E5E7EB;
+}
+
+.sober-news-row {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 1.15rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid #E5E7EB;
+  align-items: center;
+}
+
+.sober-news-row img {
+  width: 112px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.sober-news-row h4 {
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.2rem;
+  line-height: 1.35;
+}
+
+.sober-news-row:hover h4 {
+  color: #161942;
+}
+
+.sober-news-row p {
+  font-size: 0.84rem;
+  color: #4B5563;
+}
+
+.sober-dates-box {
+  background: #F7F7F5;
+  border: 1px solid #E5E7EB;
+  border-top: 3px solid #161942;
+  border-radius: 6px;
+  padding: 1.65rem;
+}
+
+.sober-dates-box h3 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.sober-dates-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sober-date-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  padding: 0.8rem 0.95rem;
+}
+
+.sober-date-item:hover {
+  border-color: #161942;
+}
+
+.sober-date-tag {
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: #161942;
+  color: #FFFFFF;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.sober-date-item strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #111827;
+}
+
+.sober-date-item span {
+  font-size: 0.78rem;
+  color: #6B7280;
+}
+
+/* Override heavy shadow/gradient on navbar Apply button in sober theme */
+body.sober-editorial .manipal-apply-btn {
+  background: #161942;
+  box-shadow: none;
+}
+
+body.sober-editorial .manipal-apply-btn:hover {
+  background: #232866;
+}
+
+@media (max-width: 960px) {
+  .sober-hero-grid,
+  .sober-editorial-grid,
+  .sober-news-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .sober-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem 0;
+  }
+  .sober-stat-cell:nth-child(2) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .sober-hero {
+    padding: 1.75rem 0 2.15rem;
+  }
+  .sober-section {
+    padding: 2.25rem 0;
+  }
+  .sober-stat-cell {
+    padding: 0.25rem 0.75rem;
+  }
+  .sober-stat-val {
+    font-size: 1.45rem;
+  }
+  .sober-news-row {
+    grid-template-columns: 84px 1fr;
+    gap: 0.85rem;
+  }
+  .sober-news-row img {
+    width: 84px;
+    height: 64px;
+  }
+  .sober-news-row p {
+    display: none;
+  }
+}
