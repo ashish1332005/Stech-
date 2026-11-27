@@ -6126,3 +6126,90 @@ body.visual-balanced .course-table tr:hover td {
     height: 165px;
   }
 }
+
+/* ==========================================================================
+   22. COMPACT INNER PAGE ACCORDION DRAWERS (SHORT PAGES, 100% CONTENT INTACT)
+   ========================================================================== */
+.vb-accordions-wrap {
+  padding: 1.5rem 0 2rem;
+  background: #F9F8F6;
+  border-top: 1px solid #ECEAE4;
+}
+
+.vb-accordion {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  margin-bottom: 0.85rem;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vb-accordion[open] {
+  border-color: #1B245C;
+  box-shadow: 0 10px 26px -10px rgba(27, 36, 92, 0.14);
+}
+
+.vb-accordion summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.15rem 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1B245C;
+  user-select: none;
+}
+
+.vb-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.vb-accordion summary:hover {
+  background: #F8FAFC;
+  color: #C83E2B;
+}
+
+.vb-acc-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #EEF2FF;
+  color: #1B245C;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.vb-accordion[open] .vb-acc-icon {
+  background: #C83E2B;
+  color: #FFFFFF;
+  transform: rotate(90deg);
+}
+
+.vb-accordion-body {
+  border-top: 1px solid #E5E7EB;
+}
+
+.vb-accordion-body > section.section-padding {
+  padding: 2rem 0 !important;
+  background: #FFFFFF !important;
+}
+
+@media (max-width: 640px) {
+  .vb-accordion summary {
+    padding: 0.95rem 1.1rem;
+    font-size: 0.94rem;
+  }
+  .vb-accordion-body > section.section-padding {
+    padding: 1.35rem 0 !important;
+  }
+}
